@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+.login-wrapper {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 80px;
+}
+
+.login-wrapper h1 {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.login-form {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form input {
+  height: 44px;
+  margin-bottom: 14px;
+  padding: 0 10px;
+  border: 1px solid #999;
+  font-size: 14px;
+}
+
+.forgot {
+  font-size: 13px;
+  color: #000;
+  text-decoration: underline;
+  margin-bottom: 25px;
+}
+
+.login-form button {
+  background: #000;
+  color: #fff;
+  border: none;
+  height: 40px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.create-account {
+  font-size: 13px;
+  text-align: center;
+  text-decoration: underline;
+  color: #000;
+  margin-bottom: 30px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+}
+
+.divider p {
+  font-size: 12px;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 22px;
+  cursor: pointer;
+}
+/* MOBILE  */
+@media (max-width: 480px) {
+
+  .login-wrapper {
+    margin-top: 60px;
+    padding: 0 16px;
+  }
+
+  .login-wrapper h1 {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+
+  .login-form {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .login-form input {
+    height: 42px;
+    font-size: 13px;
+  }
+
+  .forgot {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .login-form button {
+    height: 42px;
+    font-size: 14px;
+  }
+
+  .create-account {
+    font-size: 12px;
+    margin-bottom: 24px;
+  }
+
+  .divider {
+    margin-bottom: 24px;
+  }
+
+  .social-login {
+    font-size: 20px;
+    gap: 20px;
+  }
+}

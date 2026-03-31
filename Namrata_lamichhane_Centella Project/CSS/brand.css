@@ -1,0 +1,257 @@
+ body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+/* Header */
+.site-header {
+  width: 100%;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  white-space: nowrap;
+}
+
+.main-nav {
+  display: flex;
+  gap: 24px;
+}
+
+.main-nav a {
+  font-size: 14px;
+  text-decoration: none;
+  color: #000;
+}
+
+/* HERO / BRAND IMAGES */
+.hero {
+  width: 100%;
+}
+
+.hero-img,
+.hero-img2 {
+  width: 100%;
+}
+
+.hero-img img,
+.hero-img2 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*SERENITY SECTION */
+.serenity {
+  background: #fbfaf5;
+  padding: 70px 60px;
+}
+
+.serenity-inner {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.serenity h2 {
+  font-size: 28px;
+  color: #8b8a4f;
+}
+
+.serenity p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #777;
+}
+
+/*BRAND HERO SECTION */
+.nature-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.nature-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.nature-text {
+  position: absolute;
+  inset: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(0,0,0,0.3);
+  color: #fff;
+}
+
+.nature-text h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.nature-text p {
+  max-width: 700px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* DUAL IMAGE SECTION  */
+.dual-section {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.half {
+  width: 50%;
+  position: relative;
+  overflow: hidden; 
+}
+
+.half img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TEXT OVER IMAGE */
+.text-box {
+  position: absolute;
+  inset: 0;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.text-box h2,
+.text-box p {
+  max-width: 420px;        
+  word-wrap: break-word;
+}
+
+.text-box p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.white-text {
+  color: #fff;
+  background: rgba(0,0,0,0.25);
+}
+
+.dark-text {
+  color: #222;
+  background: rgba(255,255,255,0.6);
+}
+
+/*FOOTER */
+.footer {
+  background: #b6a36a;
+  color: #fff;
+  padding: 80px 60px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 40px;
+}
+
+.footer h2 {
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+
+.footer p,
+.footer li {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer-bottom {
+  height: 20px;
+  background: #111;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+  /* SERENITY */
+  .serenity {
+    padding: 40px 20px;
+  }
+
+  .serenity-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* BRAND HERO */
+  .nature-text h2 {
+    font-size: 24px;
+  }
+
+  .nature-text p {
+    font-size: 13px;
+  }
+
+  /* DUAL IMAGE  */
+  .dual-section {
+    min-height: auto;
+  }
+
+  .text-box {
+    padding: 20px 14px;
+  }
+
+  .text-box h2 {
+    font-size: 18px;
+  }
+
+  .text-box p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  /* FOOTER */
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}

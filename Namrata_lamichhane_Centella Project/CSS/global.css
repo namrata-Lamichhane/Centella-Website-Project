@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+
+
+
+
+.site-footer {
+  border-top: 1px solid #eee;
+  padding: 60px 60px 30px;
+}
+
+.footer-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+}
+
+
+.footer-brand {
+  max-width: 320px;
+}
+
+.footer-logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  margin-bottom: 10px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #555;
+}
+
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+}
+
+
+.footer-icons {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  font-size: 18px;
+}
+
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}
+body {
+  font-family: "Zen Kaku Gothic New", sans-serif;
+}
+body {
+  margin: 0;
+  padding: 0;
+}
